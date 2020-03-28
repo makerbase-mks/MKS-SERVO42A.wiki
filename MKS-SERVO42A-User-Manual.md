@@ -20,7 +20,7 @@ MKS SERVO42A is a small closed-loop motor. It can be used in 3D printing, CNC an
 ![MKS_SERVO42A_V1_WIRING](https://github.com/makerbase-mks/MKS-SERVO42A/blob/master/hardware/Image/MKS_SERVO42A_V1_WIRING.png)
 
 # Firmware
-- How to build and upload firmware. [click here]()
+- How to build and upload firmware. [click here](https://github.com/makerbase-mks/MKS-SERVO42A/wiki/MKS-SERVO42A--firmware-build-and-upload-tutorial)
 
 # Note
 - Thank you for using MKS products. If you have any questions during use, please contact us in time and we will work with you to solve it.
