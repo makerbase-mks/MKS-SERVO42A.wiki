@@ -20,3 +20,8 @@
 ![6_CALIBRATE](https://github.com/makerbase-mks/MKS-SERVO42A/blob/master/hardware/Image/6_CALIBRATE.png)
 - After calibration, it can be used normally
 ![7_CALIBRATE_OK](https://github.com/makerbase-mks/MKS-SERVO42A/blob/master/hardware/Image/7_CALIBRATE_OK.png)
+
+# Note
+- Thank you for using MKS products. If you have any questions during use, please contact us in time and we will work with you to solve it.
+- For more product dynamic information and tutorial materials, you can always follow MKS's Facebook and GitHub and YouTube. Thank you!
+![](https://github.com/makerbase-mks/MKS-Robin-Nano/blob/master/hardware/Image/MKS_FGA.png)
